@@ -1,0 +1,8 @@
+voucher_server
+frontend/print-vouchers.html
+frontend-admin/node_modules/
+data/voucher.json
+data/settings.json
+backend/data/voucher.json
+backend/data/settings.json
+*.log
